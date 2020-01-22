@@ -1,3 +1,5 @@
+### Consulting is the business of providing expert advice
+
 **Consultant is a professional who provides expert advice in a particular area** such as 
 * business, 
 * education, 
@@ -12,7 +14,6 @@
 * security, 
 * or any of many other specialised fields.
 
-**Consulting is the business of providing expert advice**
 
 e.g.
 The Business Consultant role is responsible for working with enterprise business partners to identify and prioritise changes needed in existing operations, development or technology to support the business project. You will translate needs into design requirements, negotiate and communicate with business clients, and ensure expectations are managed and critical objectives are addressed
@@ -23,3 +24,16 @@ The Business Consultant role is responsible for working with enterprise business
 * Proven ability to identify and cultivate relationships with key stakeholders representing a broad range of functions and levels.
 * Proven ability to negotiate skilfully in difficult situations to include settling differences.
 * Excellent communication skills focused on facilitation of meetings; ability to deliver informative, organised documentation and presentations and ability to effectively communicate in difficult and sensitive situations.
+
+### Growth Opportunities
+* Analytics and Project Management
+* Product Development and Innovation
+* Global Client Management
+* Strategic Consulting
+* Marketing & Business Development
+
+
+### Consulting Methods
+
+* Offering strategic advice is what most people associate with consulting, and with good reason. Strategy is a core part of any consulting offer and advice is a common delivery method.
+* Actually do all the work for the client. Once you are more established however, it is more common to build a team for the purpose of fulfilment or outsource to third parties for a referral fee.
