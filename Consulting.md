@@ -32,8 +32,11 @@ The Business Consultant role is responsible for working with enterprise business
 * Strategic Consulting
 * Marketing & Business Development
 
-
 ### Consulting Methods
-
 * Offering strategic advice is what most people associate with consulting, and with good reason. Strategy is a core part of any consulting offer and advice is a common delivery method.
 * Actually do all the work for the client. Once you are more established however, it is more common to build a team for the purpose of fulfilment or outsource to third parties for a referral fee.
+
+### The Three Main Types Of Consultants
+* Management Consulting - McKinsey
+* Corporate Consulting - This can look like in-house consulting services, implementation teams, B2B consulting businesses..
+* Independent Consulting -  Choose to build and run their own business around that expertise rather than continue as an employee
