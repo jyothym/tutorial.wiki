@@ -14,7 +14,6 @@
 * security, 
 * or any of many other specialised fields.
 
-
 e.g.
 The Business Consultant role is responsible for working with enterprise business partners to identify and prioritise changes needed in existing operations, development or technology to support the business project. You will translate needs into design requirements, negotiate and communicate with business clients, and ensure expectations are managed and critical objectives are addressed
 
@@ -41,3 +40,13 @@ The Business Consultant role is responsible for working with enterprise business
 * Management Consulting - McKinsey
 * Corporate Consulting - This can look like in-house consulting services, implementation teams, B2B consulting businesses..
 * Independent Consulting -  Choose to build and run their own business around that expertise rather than continue as an employee
+
+### You should interview your stakeholders for the following reasons:
+* They are aware of the business goals for the product.
+* They have a clear understanding of priorities.
+* They can help you identify the right audience for the product and characteristics of study participants.
+* They’ll establish the development timeline and lead the implementation of any changes that might result from your study.
+* They’ll—especially software engineers and designers—actually make the changes to the product based on your study findings.
+* They may provide you with the wireframes, mockups, or prototypes you’ll be using during the study.
+* They’ll be great at helping you capture critical observations.
+* They might also play a critical role in recruiting study participants.
