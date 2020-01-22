@@ -24,6 +24,7 @@ The Business Consultant role is responsible for working with enterprise business
 * Proven ability to identify and cultivate relationships with key stakeholders representing a broad range of functions and levels.
 * Proven ability to negotiate skilfully in difficult situations to include settling differences.
 * Excellent communication skills focused on facilitation of meetings; ability to deliver informative, organised documentation and presentations and ability to effectively communicate in difficult and sensitive situations.
+* Proven problem solving skills
 
 ### Growth Opportunities
 * Analytics and Project Management
