@@ -50,3 +50,13 @@ The Business Consultant role is responsible for working with enterprise business
 * They may provide you with the wireframes, mockups, or prototypes you’ll be using during the study.
 * They’ll be great at helping you capture critical observations.
 * They might also play a critical role in recruiting study participants.
+
+### To get the most out of your stakeholder interviews:
+Shut up and listen first, before you start talking.
+Take notes.
+Do not interrupt.
+Encourage a conversation among stakeholders.
+Ask open-ended questions.
+Look for body-language signals.
+Don’t ask leading questions.
+Don’t think too much. You are now in information-gathering mode. If you think too much now, you’re not listening.
