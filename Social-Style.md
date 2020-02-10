@@ -8,3 +8,4 @@ All people belong to one of the four SOCIAL STYLES(or behavioural styles), each 
 *  The Amiable Style  
 *  The Analytical Style
 
+https://www.mmsonline.com/columns/understanding-the-four-major-behavioral-styles
